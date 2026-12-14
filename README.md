@@ -1,5 +1,5 @@
 Name: Lizi,
-    Birth Year: 2007,
+Birth Year: 2007,
     Age: 19,
     Active Status: true,
     Rank: Apprentice,
