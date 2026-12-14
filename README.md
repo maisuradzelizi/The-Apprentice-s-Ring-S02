@@ -1,8 +1,9 @@
-Name: Lizi,
-Birth Year: 2007,
-Age: 19,
-Active Status: true,
-Rank: Apprentice,
+```text
+Name: Lizi
+Birth Year: 2007
+Age: 19
+Active Status: true
+Rank: Apprentice
 Completed Quests: 3
 
 string
@@ -11,11 +12,11 @@ boolean
 string
 number
 
+-----Updated Ring-----
+Name: Lizi
+Birth Year: 2007
+Age: 19
+Active Status: true
+Rank: Master
+Completed Quests: 4
 
- -----Updated Ring-----
-    Name: Lizi,
-    Birth Year: 2007,
-    Age: 19,
-    Active Status: true,
-    Rank: Master,
-    Completed Quests: 4
